@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "0mJUjWFYAJc",
+        "title": "【NVIDIA株31％急騰】フアンCEO電撃復帰でAI・半導体株が大反発！日本株はここからさらに上がるのか？",
+        "thumbnail": "https://img.youtube.com/vi/0mJUjWFYAJc/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/11/25"
+    },
+    {
         "id": "VYGKllaDMRc",
         "title": "【楽天証券に激震】最大1125万口座で情報漏えいの可能性！あなたの資産は大丈夫？今すぐ確認すべき3つの防衛策",
         "thumbnail": "https://img.youtube.com/vi/VYGKllaDMRc/maxresdefault.jpg",
