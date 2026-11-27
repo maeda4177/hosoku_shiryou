@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "GTOWAT2cB98",
+        "title": "【マンション価格高騰の裏側】実は売れていない？東京の中古マンションに広がる価格差と不動産バブルの行方",
+        "thumbnail": "https://img.youtube.com/vi/GTOWAT2cB98/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/11/27"
+    },
+    {
         "id": "0mJUjWFYAJc",
         "title": "【NVIDIA株31％急騰】フアンCEO電撃復帰でAI・半導体株が大反発！日本株はここからさらに上がるのか？",
         "thumbnail": "https://img.youtube.com/vi/0mJUjWFYAJc/maxresdefault.jpg",
