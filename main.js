@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "YobLrhJwRXE",
+        "title": "【韓国株暴落は対岸の火事ではない】半導体2社への集中が招いた異変！日経平均・S&amp;P500にも潜む危険とは？",
+        "thumbnail": "https://img.youtube.com/vi/YobLrhJwRXE/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/11/28"
+    },
+    {
         "id": "GTOWAT2cB98",
         "title": "【マンション価格高騰の裏側】実は売れていない？東京の中古マンションに広がる価格差と不動産バブルの行方",
         "thumbnail": "https://img.youtube.com/vi/GTOWAT2cB98/maxresdefault.jpg",
