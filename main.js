@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "9chwSBG9jIQ",
+        "title": "【銀行預金・ビットコインが危ない？】AIの数学革命で暗号技術に激震！投資家が知るべき本当のリスクとは",
+        "thumbnail": "https://img.youtube.com/vi/9chwSBG9jIQ/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/02"
+    },
+    {
         "id": "YobLrhJwRXE",
         "title": "【韓国株暴落は対岸の火事ではない】半導体2社への集中が招いた異変！日経平均・S&amp;P500にも潜む危険とは？",
         "thumbnail": "https://img.youtube.com/vi/YobLrhJwRXE/maxresdefault.jpg",
