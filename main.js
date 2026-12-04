@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "q0pBewLvEc8",
+        "title": "【中国富裕層に絶望の包囲網】海外に逃がした資産も把握される時代へ！中国政府が課税を強化する背景とは？",
+        "thumbnail": "https://img.youtube.com/vi/q0pBewLvEc8/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/04"
+    },
+    {
         "id": "9chwSBG9jIQ",
         "title": "【銀行預金・ビットコインが危ない？】AIの数学革命で暗号技術に激震！投資家が知るべき本当のリスクとは",
         "thumbnail": "https://img.youtube.com/vi/9chwSBG9jIQ/maxresdefault.jpg",
