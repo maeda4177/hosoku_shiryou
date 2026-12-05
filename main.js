@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "RN5MEzHw02Q",
+        "title": "【S&amp;P500で1億円を目指すな!?】実は3000万円でも十分？老後資金の常識がひっくり返る資産形成の考え方",
+        "thumbnail": "https://img.youtube.com/vi/RN5MEzHw02Q/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/05"
+    },
+    {
         "id": "q0pBewLvEc8",
         "title": "【中国富裕層に絶望の包囲網】海外に逃がした資産も把握される時代へ！中国政府が課税を強化する背景とは？",
         "thumbnail": "https://img.youtube.com/vi/q0pBewLvEc8/maxresdefault.jpg",
