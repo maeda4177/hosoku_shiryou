@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "YG1K4G8RTwY",
+        "title": "全国初の空室税で投資家に激震！不動産市場の末路とは",
+        "thumbnail": "https://img.youtube.com/vi/YG1K4G8RTwY/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/09"
+    },
+    {
         "id": "RN5MEzHw02Q",
         "title": "【S&amp;P500で1億円を目指すな!?】実は3000万円でも十分？老後資金の常識がひっくり返る資産形成の考え方",
         "thumbnail": "https://img.youtube.com/vi/RN5MEzHw02Q/maxresdefault.jpg",
