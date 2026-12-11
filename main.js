@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "cbeHte0JF9w",
+        "title": "4万ドル台へ大暴落！AI暗号解読の恐怖と米政府の異例対応…さらなる暴落はあるのか？",
+        "thumbnail": "https://img.youtube.com/vi/cbeHte0JF9w/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/11"
+    },
+    {
         "id": "YG1K4G8RTwY",
         "title": "全国初の空室税で投資家に激震！不動産市場の末路とは",
         "thumbnail": "https://img.youtube.com/vi/YG1K4G8RTwY/maxresdefault.jpg",
