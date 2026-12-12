@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "4X1IvISqo-0",
+        "title": "株価が高値から一時半値に！「持ち続ければ助かる」が通用しない恐ろしい理由",
+        "thumbnail": "https://img.youtube.com/vi/4X1IvISqo-0/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/12"
+    },
+    {
         "id": "cbeHte0JF9w",
         "title": "4万ドル台へ大暴落！AI暗号解読の恐怖と米政府の異例対応…さらなる暴落はあるのか？",
         "thumbnail": "https://img.youtube.com/vi/cbeHte0JF9w/maxresdefault.jpg",
