@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "Z__u7wmdgC4",
+        "title": "韓国株急落の裏で家計債務2000兆ウォン！ゾンビ企業急増の衝撃",
+        "thumbnail": "https://img.youtube.com/vi/Z__u7wmdgC4/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/16"
+    },
+    {
         "id": "4X1IvISqo-0",
         "title": "株価が高値から一時半値に！「持ち続ければ助かる」が通用しない恐ろしい理由",
         "thumbnail": "https://img.youtube.com/vi/4X1IvISqo-0/maxresdefault.jpg",
