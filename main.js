@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "Jbi57iF1nvY",
+        "title": "AI需要は絶好調なのに資金難で建設中断！金利上昇で始まった生き残り競争",
+        "thumbnail": "https://img.youtube.com/vi/Jbi57iF1nvY/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/18"
+    },
+    {
         "id": "Z__u7wmdgC4",
         "title": "韓国株急落の裏で家計債務2000兆ウォン！ゾンビ企業急増の衝撃",
         "thumbnail": "https://img.youtube.com/vi/Z__u7wmdgC4/maxresdefault.jpg",
