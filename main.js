@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "s20xTgbWfKI",
+        "title": "TSMC特需でアパート乱立！儲かるはずが家賃値下げ競争へ",
+        "thumbnail": "https://img.youtube.com/vi/s20xTgbWfKI/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/19"
+    },
+    {
         "id": "Jbi57iF1nvY",
         "title": "AI需要は絶好調なのに資金難で建設中断！金利上昇で始まった生き残り競争",
         "thumbnail": "https://img.youtube.com/vi/Jbi57iF1nvY/maxresdefault.jpg",
