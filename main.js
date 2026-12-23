@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "wLfYq4ld-Fg",
+        "title": "高値転売を狙った強気の売り主が大苦戦！売れ残り急増で露呈した市場の異変",
+        "thumbnail": "https://img.youtube.com/vi/wLfYq4ld-Fg/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/23"
+    },
+    {
         "id": "s20xTgbWfKI",
         "title": "TSMC特需でアパート乱立！儲かるはずが家賃値下げ競争へ",
         "thumbnail": "https://img.youtube.com/vi/s20xTgbWfKI/maxresdefault.jpg",
