@@ -1,5 +1,13 @@
 const videoData = [
     {
+        "id": "HlH4ASJMj-M",
+        "title": "日銀が1.5％に利上げ！毎月10万円払っても借金が減らない恐ろしい仕組み",
+        "thumbnail": "https://img.youtube.com/vi/HlH4ASJMj-M/maxresdefault.jpg",
+        "description": "",
+        "downloadUrl": "#",
+        "publishedDate": "2026/12/25"
+    },
+    {
         "id": "wLfYq4ld-Fg",
         "title": "高値転売を狙った強気の売り主が大苦戦！売れ残り急増で露呈した市場の異変",
         "thumbnail": "https://img.youtube.com/vi/wLfYq4ld-Fg/maxresdefault.jpg",
